@@ -1,0 +1,13 @@
+name = "Samen Lite"
+author = "Justin"
+version = "1.0.0"
+pack-format = "packwiz:1.1.0"
+
+[index]
+file = "index.toml"
+hash-format = "sha256"
+hash = "8656d0b624a34bb62f5b3a86cbfd1233b6095f7c60c2cba20cff91181717b009"
+
+[versions]
+fabric = "0.20.0"
+minecraft = "26.2"
