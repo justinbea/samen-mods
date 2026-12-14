@@ -1,0 +1,13 @@
+name = "EasyAuth"
+filename = "easyauth-mc26.2-3.5.3.jar"
+side = "server"
+
+[download]
+url = "https://cdn.modrinth.com/data/aZj58GfX/versions/du2qMOih/easyauth-mc26.2-3.5.3.jar"
+hash-format = "sha512"
+hash = "ea68e36de2b217e1f2146c7191d4849f856719fae916d046a769d20b4fd1ddb8274da9975466a60fe16fc63c4ced899a3f014d6a1b430b47f50045abe6c218b8"
+
+[update]
+[update.modrinth]
+mod-id = "aZj58GfX"
+version = "du2qMOih"

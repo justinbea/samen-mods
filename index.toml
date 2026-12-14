@@ -61,6 +61,11 @@ hash = "311dec23d3af3aaf1e2004b85b95646bfe941a4dfb36a0eac38eaf8c66a5286d"
 metafile = true
 
 [[files]]
+file = "mods/easyauth.pw.toml"
+hash = "26f48eda4663cff4dba23dd5e6335aa7a4b6df747140e1e0349f80a5f38f4fc9"
+metafile = true
+
+[[files]]
 file = "mods/entityculling.pw.toml"
 hash = "b116e6218aeb033defa1385f8490ffdcbab19607d9af44f9563d17c61a5fe1d5"
 metafile = true
