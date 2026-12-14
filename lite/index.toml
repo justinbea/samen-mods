@@ -44,3 +44,18 @@ metafile = true
 file = "mods/cloth-config.pw.toml"
 hash = "7fa9592b9948b8809018a4e7c3ca7da4d19fc5ef8c03021414cb22ae0253f083"
 metafile = true
+
+[[files]]
+file = "mods/creativecore.pw.toml"
+hash = "7ef52ee07bd8eaaebe8ba3af73fee0b6eed30884e92282eed582c2cce7aee8d7"
+metafile = true
+
+[[files]]
+file = "mods/xaeros-minimap.pw.toml"
+hash = "fb5af16d98267bef161288f0793c9693550668c89e339a9221c8596ad8ddf223"
+metafile = true
+
+[[files]]
+file = "mods/xaeros-world-map.pw.toml"
+hash = "b6579fcc1fbfd5b2f765f88a96ec1d1fb91a20ed88c729d6b642b15b7bb9b975"
+metafile = true
