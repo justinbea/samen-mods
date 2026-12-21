@@ -1,0 +1,13 @@
+name = "Samen Dev 26.3"
+author = "Justin"
+version = "1.0.0"
+pack-format = "packwiz:1.1.0"
+
+[index]
+file = "index.toml"
+hash-format = "sha256"
+hash = "33b367d865f010998cd476b8a3dc4aeddc74d9aead5f209c99b3b861eb536856"
+
+[versions]
+fabric = "0.20.1"
+minecraft = "26.3"
