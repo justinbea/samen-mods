@@ -21,6 +21,11 @@ hash = "1463a48bb8bc19dbc6d59231a65c122e0a21e52ff74c333bbbef187a2df1e5a8"
 metafile = true
 
 [[files]]
+file = "mods/axiom.pw.toml"
+hash = "85778fcee87e373095a71b1517b9eea073d1236744bf25aab355561b732f71d2"
+metafile = true
+
+[[files]]
 file = "mods/bluemap.pw.toml"
 hash = "b3caf8e25c2a3487d1e0d45bd57ec3839e949d7ee4d28ae9645c4b8e76624f30"
 metafile = true
